@@ -24,7 +24,7 @@ Led Flashlight uses the WRITE_CALENDAR feature provided by mobile device. Throug
 
 **WRITE_EXTERNAL_STORAGE**
 
-Led Flashlight uses the WRITE_EXTERNAL_STORAGE feature provided by mobile device. Through this feature, we do not specifically collect and use any personal information from the user. We accept advertisements from Third Parties ad networks which may be displayed in the application. With WRITE_CALENDAR feature, third-party advertisers, ad networks and ad platforms ("Advertising Entities") will be able to cache ads on the device storage to save network usage.
+Led Flashlight uses the WRITE_EXTERNAL_STORAGE feature provided by mobile device. Through this feature, we do not specifically collect and use any personal information from the user. We accept advertisements from Third Parties ad networks which may be displayed in the application. With WRITE_EXTERNAL_STORAGE feature, third-party advertisers, ad networks and ad platforms ("Advertising Entities") will be able to cache ads on the device storage to save network usage.
 
 **[Further Information]**
 
