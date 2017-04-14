@@ -24,7 +24,7 @@ Photo Gallery for Picasa uses the WRITE_EXTERNAL_STORAGE feature provided by mob
 
 **[Further Information]**
 
-We may also allow Advertising Entities to collect non-personal information including your device identifier, device type, device brand, device model, network type, device language, and IP address. Advertising entities may also collect non-personal information related to the performance of the advertisements, such as how many times an advertisement is shown, how long an advertisement is viewed, and any click-throughs of an advertisement. For privacy policy of ad networks that we have used, please refer to http://privacy.aol.com web address.
+We may also allow Advertising Entities to collect non-personal information including your device identifier, device type, device brand, device model, network type, device language, and IP address. Advertising entities may also collect non-personal information related to the performance of the advertisements, such as how many times an advertisement is shown, how long an advertisement is viewed, and any click-throughs of an advertisement. For privacy policy of ad networks that we have used, please refer to http://privacy.aol.com/privacy-policy/ web address.
 
 **[Contact us]**
 
